@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Spirit of Tzfat · חאן ווילה</title>
+<meta name="description" content="The Spirit of Tzfat מציעה שני מתחמי אירוח, חאן ווילה. שניהם סביבה אידילית לחופשה בעיר העתיקה של צפת.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c1f17">
+<meta property="og:title" content="The Spirit of Tzfat · חאן ווילה">
+<meta property="og:description" content="The Spirit of Tzfat מציעה שני מתחמי אירוח, חאן ווילה. שניהם סביבה אידילית לחופשה בעיר העתיקה של צפת.">
+<meta property="og:image" content="img/photos/courtyard-1.jpg">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/suez-one-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- All texts on this page are taken from spiritoftzfat.com (Hebrew pages). Section labels only are ours. -->
+<a class="skip" href="#main">דילוג לתוכן</a>
+<div class="demo-strip"><span>אתר לדוגמה · לא האתר הרשמי של <bdi lang="en">The Spirit of Tzfat</bdi></span></div>
+
+<header class="header" id="top">
+  <a class="brand" href="#top" aria-label="The Spirit of Tzfat, לראש העמוד">
+    <span class="brand-mark"><img src="img/emblem.png" alt="" width="40" height="40"></span>
+    <span class="brand-txt"><b lang="en" dir="ltr">The Spirit of Tzfat</b><small>חאן ווילה</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="ניווט ראשי">
+    <a href="#about">הוילה</a>
+    <a href="#amenities">החאן</a>
+    <a href="#suites">סוויטות</a>
+    <a href="#gallery">גלריה</a>
+    <a href="#location">מיקום</a>
+  </nav>
+  <div class="header-end">
+    <a class="phone-link" href="tel:+972587831444" dir="ltr">058-7831444</a>
+    <a class="btn btn-sand" href="#book">לבדיקת זמינות</a>
+    <button class="burger" id="burger" aria-label="תפריט" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <img class="hero-bg" src="img/photos/courtyard-1.jpg" alt="החצר של החאן">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <div class="hero-title">
+        <span class="hero-logo"><img src="img/emblem.png" alt="הלוגו של The Spirit of Tzfat" width="120" height="120"></span>
+        <div class="hero-name">
+          <h1 class="h1-en" lang="en" dir="ltr">The Spirit of Tzfat</h1>
+          <p class="hero-sub">חאן ווילה</p>
+        </div>
+      </div>
+      <p><bdi lang="en">The Spirit of Tzfat</bdi> מציעה שני מתחמי אירוח, חאן ווילה. <span class="hide-sm">שניהם סביבה אידילית לחופשה בעיר העתיקה של צפת: ליהנות מההיסטוריה הייחודית של העיר, מהאווירה הרוחנית ומהנופים עוצרי הנשימה, בנוחות וברוגע.</span></p>
+      <ul class="pills">
+        <li><i data-ico="home"></i>הוילה: 3 סוויטות</li>
+        <li><i data-ico="key"></i>החאן: 9 סוויטות</li>
+        <li><i data-ico="people"></i>הוילה: תפוסה מקסימלית 19</li>
+        <li><i data-ico="people"></i>החאן: עד 45 אנשים</li>
+        <li><i data-ico="walk"></i>הוילה: 5 דקות הליכה מהעיר העתיקה</li>
+      </ul>
+      <div class="hero-stats" aria-label="במספרים">
+        <div><b>3</b><small>סוויטות<br>בוילה</small></div>
+        <div><b>19</b><small>תפוסה<br>בוילה</small></div>
+        <div><b>9</b><small>סוויטות<br>בחאן</small></div>
+        <div><b>45</b><small>אנשים<br>בחאן</small></div>
+      </div>
+      <a class="btn btn-sand hero-cta-sm" href="#book">לבדיקת זמינות</a>
+    </div>
+    <form class="book glass" id="book" aria-label="בדיקת זמינות">
+      <div class="book-head">
+        <h2>בדיקת<br>זמינות</h2>
+        <p><small>אנו זמינים</small><b>לכל שאלה</b><small dir="ltr">058-7831444</small></p>
+      </div>
+      <div class="book-row">
+        <label>הגעה<input type="date" name="in" required></label>
+        <label>עזיבה<input type="date" name="out" required></label>
+      </div>
+      <label>מתחם
+        <select name="place"><option>הוילה</option><option>החאן</option><option>עוד לא יודעים</option></select>
+      </label>
+      <label>אורחים
+        <select name="guests" id="guestSel"></select>
+      </label>
+      <button class="btn btn-sand btn-block" type="submit">בדיקת זמינות בוואטסאפ</button>
+    </form>
+  </div>
+</section>
+
+<!-- THE VILLA -->
+<section class="sec wrap about" id="about">
+  <div class="about-text">
+    <p class="kicker">סיפורה של הוילה</p>
+    <h2>לגבי הוילה</h2>
+    <p class="lede">החלום שלנו היה למצוא ולשפץ בית ישן בצפת. רצינו ליצור בית הרחק מהבית, מקום שיוכל להכיל בנוחות משפחה גדולה. החזון שלנו היה להפוך את החלל הזה לחמים ומזמין אבל גם יוקרתי ופרטי לחלוטין.</p>
+    <ul class="rows">
+      <li><i data-ico="pin"></i><div><h3>בלב העיר</h3><p>כאן, בלב העיר הקסומה והעתיקה צפת, הממוקמת בסמיכות מושלמת לאתרי התיירות הטבעיים, הרוחניים וההיסטוריים השונים, גלריות אמנים, מוסדות מסחריים, מסעדות ובתי קפה.</p></div></li>
+      <li><i data-ico="home"></i><div><h3>הנוחות של בית עם יוקרה של מלון</h3><p>עם חניה נגישה ונופים מדהימים.</p></div></li>
+      <li><i data-ico="people"></i><div><h3>בית ההארחה היחיד בגודלו בצפת</h3><p>אידיאלי לקבוצות או משפחות גדולות שרוצות להתארח יחד תוך הקפדה על פרטיות לכל זוג או תא משפחתי, חוויה אינטימית שלא ניתן למצוא במקומות אחרים.</p></div></li>
+    </ul>
+  </div>
+  <div class="collage">
+    <button class="c-big" data-open="villa-living-1"><img src="img/thumbs/villa-living-1.jpg" alt="הסלון ופינת האוכל בוילה" loading="lazy"></button>
+    <button data-open="villa-balcony-1"><img src="img/thumbs/villa-balcony-1.jpg" alt="המרפסת" loading="lazy"></button>
+    <button data-open="villa-living-2"><img src="img/thumbs/villa-living-2.jpg" alt="הסלון" loading="lazy"></button>
+  </div>
+</section>
+
+<!-- THE KHAN -->
+<section class="sec wrap" id="amenities">
+  <div class="sec-head">
+    <div><p class="kicker">החאן</p><h2>חאן וחדרי אירוח</h2></div>
+    <p>ממוקם קרוב ללב העיר העתיקה של עיר הקודש צפת בצד המזרחי שלה, בהרי הגליל המחדשים ומעוררי ההשראה, החאן הוא המקום המושלם לחופשות, שבתות, ריטריטים ואירועים משפחתיים או מקצועיים.</p>
+  </div>
+  <div class="amen">
+    <article class="amen-big" data-open="courtyard-2">
+      <img src="img/photos/courtyard-2.jpg" alt="החצר של החאן" loading="lazy">
+      <div class="amen-big-txt">
+        <span class="round"><i data-ico="tree"></i></span>
+        <h3>החצר</h3>
+        <p>9 הסוויטות בנויות סביב חצר גדולה המוצלת בעצי פרי עתיקים ומרוצפות באבן לבנה יפה. מזמינה התרגעות בכיסאות נדנדה באור השמש המוצל, החצר מספקת גם את הבילוי של הילדים (פינג פונג, כדורסל, טרמפולינה). בנוסף, יש מקום לסוכה גדולה המתאימה לעד 30 איש.</p>
+      </div>
+    </article>
+    <div class="amen-list">
+      <article class="amen-item" data-open="matat-2"><i data-ico="bed"></i><div><small>החאן</small><h4>9 סוויטות</h4><p>סוויטות-חדר שינה גדולות ברמה גבוהה הבנויות באבן מגולפת לבנה אצילה.</p></div><img src="img/thumbs/matat-2.jpg" alt="" loading="lazy"></article>
+      <article class="amen-item" data-open="odem-5"><i data-ico="bath"></i><div><small>החאן</small><h4>חדר רחצה פרטי</h4><p>לכל חדר או סוויטה חדר רחצה פרטי משלו, פינת ישיבה, פינת קפה ומסך טלוויזיה גדול.</p></div><img src="img/thumbs/odem-5.jpg" alt="" loading="lazy"></article>
+      <article class="amen-item" data-open="matat-3"><i data-ico="dish"></i><div><small>החאן</small><h4>מטבחון מאובזר</h4><p>ברוב החדרים יש גם מטבחון מאובזר (קומקום, מיקרוגל, מקרר, מכשירי חשמל לשבת ויודאיקה לשבת).</p></div><img src="img/thumbs/matat-3.jpg" alt="" loading="lazy"></article>
+      <article class="amen-item" data-open="gilboa-2"><i data-ico="snow"></i><div><small>החאן</small><h4>מיזוג ו-WIFI</h4><p>כמובן שיש מיזוג בכל החדרים ואזורי החאן וכן WIFI חזק.</p></div><img src="img/thumbs/gilboa-2.jpg" alt="" loading="lazy"></article>
+    </div>
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section class="sec wrap">
+  <div class="sec-head">
+    <h2>הפרטים הקטנים</h2>
+    <p>זה העונג והכבוד שלנו להבטיח שהשהייה שלכם תהיה יוקרתית ונוחה כאחד.</p>
+  </div>
+  <div class="index">
+    <aside class="index-side">
+      <img src="img/thumbs/villa-balcony-4.jpg" alt="" loading="lazy">
+      <div class="index-side-in">
+        <p class="kicker light">● במספרים</p>
+        <h3>וילה וחאן</h3>
+        <p>מתאימים למגוון אורחים, מיחידים וזוגות ועד למשפחות קטנות וגדולות כאחד.</p>
+        <dl>
+          <div><dt>3</dt><dd>סוויטות בוילה</dd></div>
+          <div><dt>19</dt><dd>תפוסת שינה מקסימלית בוילה</dd></div>
+          <div><dt>9</dt><dd>סוויטות בחאן</dd></div>
+          <div><dt>45</dt><dd>אנשים בחאן</dd></div>
+        </dl>
+      </div>
+    </aside>
+    <div class="index-main">
+      <ol class="index-grid" id="indexGrid"></ol>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPLORE BY SPACE -->
+<section class="sec wrap" id="explore">
+  <h2>המקום</h2>
+  <p class="under">בחרו מה לראות:</p>
+  <div class="explore">
+    <button class="explore-photo" id="exPhoto" aria-label="הגדלת התמונה"><img id="exImg" src="img/photos/villa-view-2.jpg" alt=""></button>
+    <div class="explore-side">
+      <div class="tabs" role="tablist" id="exTabs"></div>
+      <h3 id="exTitle"></h3>
+      <p id="exText"></p>
+      <div class="ex-thumbs" id="exThumbs"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SUITES -->
+<section class="sec wrap" id="suites">
+  <div class="sec-head">
+    <div><p class="kicker">יחידות</p><h2>סוויטות ויחידות</h2></div>
+    <div class="seg" role="tablist" id="suiteSeg">
+      <button role="tab" aria-selected="true" data-p="villa">הוילה · 3</button>
+      <button role="tab" aria-selected="false" data-p="khan">החאן · 9</button>
+    </div>
+  </div>
+  <p class="place-note" id="placeNote"></p>
+  <div class="suites" id="suiteGrid"></div>
+</section>
+
+<!-- IN THE DETAILS -->
+<section class="sec wrap">
+  <div class="sec-head">
+    <h2>בפרטים הקטנים</h2>
+    <p>החאן משחק בהרמוניה מושלמת בין האבנים הישנות של צפת, קירות וחלונות מקומרו ויטראז׳, לבין קונסטרוקציות עץ מלא של קומות ביניים, מסגרות ומיטות בנוחות מיטבית גם בעץ מלא.</p>
+  </div>
+  <div class="bento">
+    <article class="bento-big" data-open="dining-2">
+      <img src="img/photos/dining-2.jpg" alt="חדר האוכל" loading="lazy">
+      <div><h3>חדר האוכל</h3><p>חדר האוכל הגדול מכיל בנוחות עד 45 איש (מקסימום 55). המטבח מאובזר במלואו לשבת מסורתית ולכל אירוע משפחתי או מקצועי אחר.</p></div>
+    </article>
+    <article class="bento-card" data-open="matat-2"><div><h4>מתת</h4><p>מגולף באבן צפתית אצילית, ייחודו בתקרת הכיפה הגבוהה והיפה.</p><span class="dot">החאן</span></div><img src="img/thumbs/matat-2.jpg" alt="" loading="lazy"></article>
+    <article class="bento-card" data-open="villa-balcony-3"><div><h4>המרפסת</h4><p>מרפסת דיסקרטית וגדולה המוצלת על ידי עץ תאנה עתיק המציעה נוף להרים מסביב.</p><span class="dot">הוילה</span></div><img src="img/thumbs/villa-balcony-3.jpg" alt="" loading="lazy"></article>
+    <article class="bento-card" data-open="odem-3"><div><h4>אודם</h4><p>סוויטה גדולה עם מיטה זוגית ולופט עץ לשני ילדים בוגרים.</p><span class="dot">החאן</span></div><img src="img/thumbs/odem-3.jpg" alt="" loading="lazy"></article>
+  </div>
+</section>
+
+<!-- SHABBAT AND KITCHEN -->
+<section class="sec wrap" id="details">
+  <div class="sec-head">
+    <div><p class="kicker">הפרטים הקטנים</p><h2>מגוון אפשרויות לשבת</h2></div>
+    <p>כמו כן, הבית מציע מגוון אפשרויות לשבת כדי להרגיש בבית.</p>
+  </div>
+  <div class="trust">
+    <article class="trust-photo">
+      <img src="img/thumbs/villa-welcome.jpg" alt="הוילה" loading="lazy">
+      <span class="badge"><b>כשר</b><small>לחלוטין</small></span>
+      <div><h3>המטבח כשר לחלוטין</h3><p>הוילה כוללת סלון ופינת אוכל גדולים, מטבח כשר מצויד למחצה וחדרי רחצה בסגנון ספא.</p></div>
+    </article>
+    <div class="trust-list">
+      <article><i data-ico="candle"></i><div><h4>לשבת</h4><p>בוילה: נייר טואלט חתוך מראש, כד מים חמים ופלטת שבת, ערכות קידוש והבדלה, נרות שבת ומפה לשולחן שבת. בסוויטות החאן: ערכת קידוש והבדלה, נרות, פלייסמאט, פלטה ומחמם מים, הכל מוכן!</p></div></article>
+      <article><i data-ico="dish"></i><div><h4>המטבח בוילה</h4><p>מקרר בגודל משפחתי, כיריים חשמליות לבישול, פינת קפה ותה, כוסות, צלחות, סכו״ם וכלי מטבח, קערות הגשה, קומקום מים חמים, מגבות מטבח, מגהץ וקרש, סבון כלים וספוגי כלים המתאימים לשימוש בשבת.</p></div></article>
+      <article><i data-ico="bath"></i><div><h4>מצעים ומגבות</h4><p>לאורחים מובטח סדינים ומגבות נקיים וללא הגבלה (100% כותנה) ומגוון רחב של אביזרי מקלחת (שמפו, מרכך וג׳ל רחצה).</p></div></article>
+    </div>
+  </div>
+  <div class="trio">
+    <article><div class="trio-top"><span class="stars">✦ ✦ ✦</span><span>החאן</span></div><h3>הילדים התפנקו במיוחד</h3><p>עם טרמפולינה אמיתית, שולחן פינג פונג ומשחקי כדור שונים, כדורסל, חצים וקשתות. אווירה משפחתית נשמרת לכל משפחה או קבוצה.</p><ul class="mini"><li>טרמפולינה</li><li>פינג פונג</li><li>כדורסל</li></ul></article>
+    <article><div class="trio-top"><span class="stars">✦ ✦ ✦</span><span>החאן</span></div><h3>קייטרינג ופעילויות</h3><p>מגוון פעילויות מוצעות להנאת צעירים ומבוגרים כאחד, כמו כן ניתן להציע שירות קייטרינג בכל התקציב, הכל מוצע בסטנדרטים הגבוהים ביותר של כשרות ועד שומרי שבת.</p><ul class="mini"><li>פעילויות</li><li>קייטרינג</li><li>שומרי שבת</li></ul></article>
+    <article><div class="trio-top"><span class="stars">✦ ✦ ✦</span><span>הוילה</span></div><h3>פרטיות מלאה ונוחות</h3><p>הדירה מאובזרת ביחידות מיזוג וחימום בכל חדר (עם אפשרות טיימר שבת), מכונת כביסה/מייבש וטלוויזיה בכבלים ו-WiFi. הוא מציע פרטיות מלאה ונוחות ממש בלב העיר.</p><ul class="mini"><li>טיימר שבת</li><li>כביסה/מייבש</li><li>WiFi</li></ul></article>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="sec wrap story">
+  <div class="story-photo"><img src="img/thumbs/courtyard-4.jpg" alt="החאן" loading="lazy"></div>
+  <div>
+    <p class="kicker">החאן</p>
+    <h2>סיפורו של החאן</h2>
+    <p>השם ״חאן״ מתאר את ארכיתקטורת המקום באופן מושלם: בניין רבוע מלא ביחידות דיור, אשר את כולם מקשרת חצר פנימית יפהפייה שגם הולך יד ביד עם פאר ורמה, ומייצג את ההיסטוריה העשירה של צפת. הוא אף מסמל פעילות כלכלית דינמית, כאשר בזמנו שומשו החאנים על ידי נוסעים וסוחרים.</p>
+    <p>כששיפצנו את החורבה, כבר נוצרה אווירה ייחודית, תפאורה שהיינו צריכים לשמר ולשפר. לאחר מכן החלטנו לשמור על שילוב חכם של אבנים ישנות עם עץ מלא ובנוי בחוכמה כדי להתאים לצרכים של בתי הארחה יוקרתיים. הכל נבנה כדי להחזיר את רוחם של מבנים עתיקים, עד לתאורה שהיא גם אינטימית וחמימה!</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec wrap" id="gallery">
+  <div class="sec-head">
+    <div><p class="kicker">גלריה</p><h2>כל התמונות</h2></div>
+    <div class="tabs" role="tablist" id="galTabs">
+      <button role="tab" aria-selected="true" data-f="all">הכל</button>
+      <button role="tab" aria-selected="false" data-f="villa">הוילה</button>
+      <button role="tab" aria-selected="false" data-f="khan">החאן</button>
+      <button role="tab" aria-selected="false" data-f="common">חצר וחדר אוכל</button>
+      <button role="tab" aria-selected="false" data-f="view">נוף ומרפסת</button>
+    </div>
+  </div>
+  <div class="masonry" id="galGrid"></div>
+</section>
+
+<!-- LOCATION -->
+<section class="sec wrap loc" id="location">
+  <div>
+    <p class="kicker">מיקום</p>
+    <h2>העיר העתיקה של צפת</h2>
+    <p class="lede">וילת <bdi lang="en">The Spirit of Tzfat</bdi> ממוקמת חמש דקות הליכה מהעיר העתיקה של צפת. האורחים יכולים לגשת בקלות לאתרים ההיסטוריים, התרבותיים והדתיים הרבים של העיר, כמו גם למסעדות וחנויות מקומיות באזור המסחרי של העיר.</p>
+    <ul class="loc-rows">
+      <li><i data-ico="pin"></i><div><h3>העיר העתיקה</h3><p>אתרים היסטוריים, תרבותיים ודתיים, מסעדות וחנויות.</p></div><span>הוילה: 5 דקות הליכה</span></li>
+      <li><i data-ico="candle"></i><div><h3>בתי הכנסת העתיקים</h3><p>החאן נמצא במרחק הליכה מסמטאות העיר העתיקה ובתי הכנסת הנודעים העתיקים כמו האר״י והאבוהב, אלשיך או קארו.</p></div><span>החאן: במרחק הליכה</span></li>
+      <li><i data-ico="dish"></i><div><h3>מסעדות</h3><p>רוב המסעדות ואפשרויות הטייק-אאוט בצפת וסביבותיה הן כשרות – מהדרין, מה שמקל וטעים לאכול בחוץ.</p></div><span>צפת</span></li>
+    </ul>
+  </div>
+  <div class="loc-photo">
+    <img src="img/thumbs/villa-view-2.jpg" alt="נוף" loading="lazy">
+    <div><h3>צפת</h3><p>אחת הערים הקדושות בישראל.</p></div>
+  </div>
+</section>
+
+<section class="wrap mapcard">
+  <div class="map-info">
+    <p class="kicker">פרטים</p>
+    <h2>כתובות</h2>
+    <div class="addr" id="addrBtns">
+      <button class="addr-btn on" data-q="הפלמ״ח 21 צפת"><i data-ico="home"></i><span><b>וילה</b><small>רחוב הפלמ״ח 21</small></span></button>
+      <button class="addr-btn" data-q="כ״ה 8 צפת"><i data-ico="key"></i><span><b>חאן</b><small>רחוב כ״ה 8</small></span></button>
+    </div>
+    <div class="nav-btns">
+      <a class="btn btn-line" id="wazeBtn" target="_blank" rel="noopener" href="#">ניווט ב-Waze</a>
+      <a class="btn btn-line" id="gmapsBtn" target="_blank" rel="noopener" href="#">Google Maps</a>
+    </div>
+  </div>
+  <div class="map">
+    <iframe id="mapFrame" title="מפת Google של הכתובת שנבחרה" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+    <div class="map-consent" id="mapConsent">
+      <p>המפה מגיעה מ-Google Maps, ששומרת עוגיות של Google. היא תוצג רק אחרי שתאשרו.</p>
+      <button type="button" class="btn btn-sand" id="mapAllow">הצגת המפה</button>
+    </div>
+    <span class="map-tag" id="mapTag"><b>וילה</b><small>רחוב הפלמ״ח 21, צפת</small></span>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="wrap">
+  <div class="cta">
+    <img src="img/photos/villa-balcony-2.jpg" alt="" loading="lazy">
+    <div class="cta-copy">
+      <p class="kicker light">צור קשר</p>
+      <h2>אנו זמינים לכל שאלה</h2>
+      <p>ושמחים להציע לכם מגוון הצעות תיירותיות שיהפכו את שהותכם בצפת למהנה ומשמעותית.</p>
+    </div>
+    <div class="cta-box glass">
+      <h3>בדיקת זמינות</h3>
+      <p dir="ltr">058-7831444 · contact@spiritoftzfat.com</p>
+      <a class="btn btn-sand btn-block" data-wa href="#">קישור ישר לוואצאפ</a>
+      <div class="cta-stats"><div><b>3</b><small>סוויטות בוילה</small></div><div><b>9</b><small>סוויטות בחאן</small></div><div><b>45</b><small>אנשים בחאן</small></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap footer">
+  <div class="foot-top">
+    <div>
+      <a class="brand" href="#top"><span class="brand-mark"><img src="img/emblem.png" alt="" width="40" height="40"></span><span class="brand-txt"><b lang="en" dir="ltr">The Spirit of Tzfat</b><small>חאן ווילה</small></span></a>
+      <h2 lang="en" dir="ltr" class="h2-en">The Spirit of Tzfat</h2><p class="foot-sub">וילה וחאן</p>
+      <p>וילת <bdi lang="en">The Spirit of Tzfat</bdi> היא מסגרת נופש יוקרתית באחד מהמקומות הרוחניים ביותר בישראל.</p>
+    </div>
+    <div class="foot-card">
+      <img src="img/thumbs/villa-view-1.jpg" alt="" loading="lazy">
+      <div><h3>דף קשר</h3><p dir="ltr">058-7831444</p><a class="btn btn-sand" data-wa href="#">קישור ישר לוואצאפ ←</a></div>
+    </div>
+  </div>
+  <div class="foot-cols">
+    <div><h4 lang="en" dir="ltr">The Spirit of Tzfat</h4><p>שני מתחמי אירוח בצפת: חאן ווילה.</p></div>
+    <div><h4>ניווט</h4><ul><li><a href="#about">הוילה</a></li><li><a href="#amenities">החאן</a></li><li><a href="#suites">סוויטות</a></li><li><a href="#gallery">גלריה</a></li><li><a href="#location">מיקום</a></li></ul></div>
+    <div><h4>כתובות</h4><ul><li>רחוב כ״ה 8, צפת</li><li>רחוב ירושלים 112, צפת</li><li>רחוב הפלמ״ח 21, צפת</li></ul></div>
+    <div><h4>פרטים</h4><ul><li><a href="tel:+972587831444" dir="ltr">058-7831444</a></li><li><a href="mailto:contact@spiritoftzfat.com">contact@spiritoftzfat.com</a></li><li><a data-wa href="#">קישור ישר לוואצאפ</a></li></ul></div>
+  </div>
+  <nav class="foot-legal" aria-label="מידע משפטי">
+    <button type="button" data-dlg="dlg-acc">הצהרת נגישות</button>
+    <button type="button" data-dlg="dlg-privacy">מדיניות פרטיות ועוגיות</button>
+    <button type="button" id="ccReopen">הגדרות עוגיות</button>
+  </nav>
+  <div class="foot-bottom"><span>אתר לדוגמה, לא האתר הרשמי. התמונות והטקסטים מתוך spiritoftzfat.com.</span><span lang="en" dir="ltr">THE SPIRIT OF TZFAT · VILLA &amp; KHAN</span></div>
+</footer>
+
+<a class="wa-float" data-wa href="#" aria-label="שליחת הודעה בוואטסאפ (נפתח בחלון חדש)"><span class="wa-label" aria-hidden="true">דברו איתנו בוואטסאפ</span>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5c0-.2-.7-1.7-1-2.3s-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<!-- Accessibility menu -->
+<button type="button" class="a11y-btn" id="a11yBtn" aria-label="תפריט נגישות" aria-expanded="false" aria-controls="a11yPanel">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="3.6" r="2.1"/><path d="M4 7.6c2.6.7 5.3 1 8 1s5.4-.3 8-1l.5 1.9c-2.1.6-4.3.9-6.5 1.1v3.2l2.3 7.7-1.9.6L12 15.4l-2.4 6.7-1.9-.6L10 13.8v-3.2c-2.2-.2-4.4-.5-6.5-1.1z"/></svg>
+</button>
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-labelledby="a11yTitle" hidden>
+  <div class="a11y-head">
+    <h2 id="a11yTitle">תפריט נגישות</h2>
+    <button type="button" class="a11y-x" id="a11yClose" aria-label="סגירת תפריט הנגישות">×</button>
+  </div>
+  <div class="a11y-size" role="group" aria-label="גודל טקסט">
+    <button type="button" data-fs="-1" aria-label="הקטנת טקסט">א-</button>
+    <span id="a11yFs" aria-live="polite">100%</span>
+    <button type="button" data-fs="1" aria-label="הגדלת טקסט">א+</button>
+  </div>
+  <div class="a11y-grid">
+    <button type="button" aria-pressed="false" data-a11y="dark" data-group="contrast">ניגודיות כהה</button>
+    <button type="button" aria-pressed="false" data-a11y="light" data-group="contrast">ניגודיות בהירה</button>
+    <button type="button" aria-pressed="false" data-a11y="mono">מונוכרום (שחור-לבן)</button>
+    <button type="button" aria-pressed="false" data-a11y="links">הדגשת קישורים וכפתורים</button>
+    <button type="button" aria-pressed="false" data-a11y="headings">הדגשת כותרות</button>
+    <button type="button" aria-pressed="false" data-a11y="font">גופן קריא</button>
+    <button type="button" aria-pressed="false" data-a11y="spacing">ריווח טקסט</button>
+    <button type="button" aria-pressed="false" data-a11y="still">עצירת אנימציות</button>
+    <button type="button" aria-pressed="false" data-a11y="cursor">סמן עכבר גדול</button>
+    <button type="button" aria-pressed="false" data-a11y="focus">הדגשת פוקוס מקלדת</button>
+  </div>
+  <button type="button" class="a11y-reset" id="a11yReset">איפוס הגדרות הנגישות</button>
+  <button type="button" class="a11y-link" data-dlg="dlg-acc">להצהרת הנגישות</button>
+</div>
+
+<!-- Cookie banner -->
+<section class="cc" id="cc" aria-labelledby="ccTitle" hidden>
+  <h2 id="ccTitle">האתר משתמש בעוגיות</h2>
+  <p>עוגיות הכרחיות שומרות את הבחירות שלכם באתר (כמו הגדרות הנגישות והבחירה כאן). המפה של Google Maps שומרת עוגיות משלה, והיא תוצג רק אם תאשרו. אין באתר כלי מעקב או פרסום. <button type="button" class="cc-more" data-dlg="dlg-privacy">למדיניות הפרטיות והעוגיות</button></p>
+  <div class="cc-btns">
+    <button type="button" class="btn btn-sand" id="ccAll">אישור כל העוגיות</button>
+    <button type="button" class="btn btn-line" id="ccEssential">רק הכרחיות</button>
+  </div>
+</section>
+
+<!-- Accessibility statement -->
+<dialog class="doc" id="dlg-acc" aria-labelledby="accT">
+  <div class="doc-in">
+    <button type="button" class="doc-x" aria-label="סגירה">×</button>
+    <h2 id="accT">הצהרת נגישות</h2>
+    <p>אנחנו רוצים שכל אחד ואחת יוכלו להשתמש באתר בקלות, כולל אנשים עם מוגבלות. האתר הותאם לפי תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג-2013, ולפי התקן הישראלי ת״י 5568 (המבוסס על הנחיות WCAG 2.0) ברמה AA, ככל שניתן.</p>
+    <h3>מה עשינו באתר</h3>
+    <ul>
+      <li>אפשר לגלוש בכל האתר עם מקלדת בלבד (Tab, Enter, Esc והחיצים), וכל רכיב שמקבל פוקוס מסומן.</li>
+      <li>קישור "דילוג לתוכן" בראש העמוד, למי שמשתמש במקלדת או בקורא מסך.</li>
+      <li>לכפתורים ולקישורים יש שמות ברורים, ולתמונות יש תיאור טקסט.</li>
+      <li>האתר מותאם למחשב, לטאבלט ולטלפון, ואפשר להגדיל בו טקסט.</li>
+      <li>כשהמכשיר מוגדר ל"הפחתת תנועה", האנימציות באתר נעצרות.</li>
+      <li>תפריט נגישות (הכפתור בפינת המסך): הגדלה והקטנה של טקסט, ניגודיות כהה ובהירה, מונוכרום, הדגשת קישורים וכותרות, גופן קריא, ריווח טקסט, עצירת אנימציות, סמן עכבר גדול והדגשת פוקוס. הבחירות נשמרות במכשיר שלכם.</li>
+    </ul>
+    <h3>חלקים שעשויים להיות פחות נגישים</h3>
+    <p>המפה של Google Maps מגיעה משירות חיצוני, ועלולה להיות קשה לשימוש עם קורא מסך. הכתובות כתובות ליד המפה, ויש כפתורי ניווט ב-Waze וב-Google Maps.</p>
+    <h3>נגישות המתחמים עצמם</h3>
+    <p>למידע על נגישות הוילה והחאן, פנו אלינו לפני ההגעה.</p>
+    <h3>נתקלתם בבעיה?</h3>
+    <p>אם משהו באתר לא נגיש לכם, נשמח לשמוע ולתקן. כדאי לציין את הדף, את הבעיה ואת הדפדפן והמכשיר שבהם השתמשתם.</p>
+    <ul>
+      <li>טלפון: <a href="tel:+972587831444" dir="ltr">058-7831444</a></li>
+      <li>אימייל: <a href="mailto:contact@spiritoftzfat.com">contact@spiritoftzfat.com</a></li>
+      <li><a data-wa href="#">וואטסאפ</a></li>
+    </ul>
+    <p class="doc-date">עדכון אחרון של ההצהרה: 13.12.2026</p>
+  </div>
+</dialog>
+
+<!-- Privacy & cookies -->
+<dialog class="doc" id="dlg-privacy" aria-labelledby="privT">
+  <div class="doc-in">
+    <button type="button" class="doc-x" aria-label="סגירה">×</button>
+    <h2 id="privT">מדיניות פרטיות ועוגיות</h2>
+    <p>כאן מוסבר איזה מידע נאסף כשמשתמשים באתר, ומה עושים איתו.</p>
+    <h3>בדיקת זמינות והוואטסאפ</h3>
+    <p>טופס "בדיקת זמינות" לא שומר ולא שולח שום דבר מהאתר. כשלוחצים על הכפתור, נפתחת בוואטסאפ הודעה מוכנה עם הפרטים שמילאתם, ואתם מחליטים אם לשלוח אותה. הפרטים שתשלחו ישמשו רק כדי לחזור אליכם.</p>
+    <h3>עוגיות ואחסון במכשיר</h3>
+    <ul>
+      <li><b>הכרחיות:</b> האתר שומר במכשיר שלכם (ב-localStorage) רק את הבחירה שלכם לגבי עוגיות ואת הגדרות הנגישות, כדי לזכור אותן בביקור הבא. המידע הזה לא נשלח לאף אחד.</li>
+      <li><b>Google Maps:</b> המפה בחלק "מיקום" מגיעה מ-Google, ש-Google שומרת בה עוגיות לפי <a href="https://policies.google.com/privacy?hl=iw" target="_blank" rel="noopener">מדיניות הפרטיות שלה</a>. המפה נטענת רק אחרי שאישרתם.</li>
+      <li>אין באתר כלי סטטיסטיקה, מעקב או פרסום.</li>
+    </ul>
+    <p>אפשר לשנות את הבחירה בכל זמן בקישור "הגדרות עוגיות" בתחתית העמוד.</p>
+    <h3>קישורים חיצוניים</h3>
+    <p>הכפתורים של וואטסאפ, Waze ו-Google Maps פותחים את השירותים האלה, והשימוש בהם כפוף לתנאים שלהם.</p>
+    <h3>הזכויות שלכם</h3>
+    <p>אפשר לבקש לראות, לתקן או למחוק פרטים ששלחתם. פנו אלינו בטלפון <a href="tel:+972587831444" dir="ltr">058-7831444</a> או באימייל <a href="mailto:contact@spiritoftzfat.com">contact@spiritoftzfat.com</a>.</p>
+    <p class="doc-date">עדכון אחרון: 13.12.2026</p>
+  </div>
+</dialog>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="תמונה מוגדלת" hidden>
+  <button class="lb-close" aria-label="סגירה">×</button>
+  <button class="lb-prev" aria-label="הקודמת">›</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-next" aria-label="הבאה">‹</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
