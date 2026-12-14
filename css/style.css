@@ -351,7 +351,7 @@ body.lb-open { overflow: hidden; }
 @media (max-width: 1100px) {
   .hero-in { flex-direction: column; align-items: stretch; }
   .book { width: 100%; max-width: 520px; }
-  .index { grid-template-columns: 1fr; }
+  .index { grid-template-columns: minmax(0, 1fr); }
   .index-side { min-height: 0; }
   .index-side dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 20px; }
   .index-side dl div { flex-direction: column; gap: 2px; }
@@ -693,3 +693,6 @@ html.a11y-light input::-webkit-datetime-edit { color: #000 !important; }
 html.a11y-light input[type="date"]::-webkit-calendar-picker-indicator { filter: none !important; }
 /* phone: keep the hero button clear of the two side buttons */
 @media (max-width: 640px) { .hero-copy { padding-bottom: 76px; } }
+/* small phones: footer contact card fits its frame */
+.foot-card > div { min-width: 0; max-width: 100%; }
+@media (max-width: 380px) { .foot-card .btn { white-space: normal; padding-inline: 18px; } }
