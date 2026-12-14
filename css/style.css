@@ -696,3 +696,35 @@ html.a11y-light input[type="date"]::-webkit-calendar-picker-indicator { filter: 
 /* small phones: footer contact card fits its frame */
 .foot-card > div { min-width: 0; max-width: 100%; }
 @media (max-width: 380px) { .foot-card .btn { white-space: normal; padding-inline: 18px; } }
+
+/* ===================== Phone: more air, less clutter ===================== */
+@media (max-width: 640px) {
+  /* "הפרטים הקטנים": number up top instead of an empty band under each item */
+  .index-grid li { padding: 18px 16px; gap: 14px; }
+  .index-grid .num { top: 18px; bottom: auto; font-size: 1rem; }
+  .index-grid h4 { padding-inline-end: 34px; }
+  .index-side-in { padding: 26px 22px; }
+  .index-side dl { grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .index-side dl div { padding: 10px 0; }
+  .index-side dt { font-size: 2.1rem; }
+  /* amenity cards: text + photo only, the icon repeats the title */
+  .amen-item { gap: 14px; padding: 12px 12px 12px 14px; }
+  .amen-item > .ico { display: none; }
+  .amen-item img { width: 84px; height: 84px; }
+  /* location rows: the distance label goes under the text, not squeezed beside it */
+  .loc-rows li { flex-wrap: wrap; align-items: flex-start; gap: 6px 14px; }
+  .loc-rows li > div { flex: 1 1 0; min-width: 0; }
+  .loc-rows > li > span { flex-basis: 100%; padding-inline-start: 54px; white-space: normal; font-size: .8rem; color: var(--copper); }
+  /* detail cards: a bit more room for the text */
+  .bento-card { grid-template-columns: 1.5fr 1fr; }
+  .bento-card > div { padding: 18px 16px; }
+  /* footer: navigation in two columns */
+  .foot-cols > div:nth-child(2) ul { columns: 2; column-gap: 20px; }
+  /* side buttons a little smaller */
+  .wa-float { width: 50px; height: 50px; }
+  .wa-float svg { width: 26px; }
+  /* gallery: "show all" button */
+  .btn.gal-more { display: flex; margin: 22px auto 0; }
+}
+.gal-more { display: none; }
+.gal-more[hidden] { display: none !important; }

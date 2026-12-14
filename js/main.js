@@ -219,10 +219,20 @@ const FILTERS = {
   common: (p) => p.g === "common",
   view: (p) => p.g === "view",
 };
+// phones show the first photos, then a "show all" button (keeps the page short)
+const GAL_FIRST = 10, galSmall = matchMedia("(max-width: 640px)");
+let galAll = false;
+const galMore = document.createElement("button");
+galMore.type = "button"; galMore.className = "btn btn-line gal-more";
+$("#galGrid").after(galMore);
 function renderGallery(f) {
   const list = PHOTOS.filter(FILTERS[f]), grid = $("#galGrid");
+  const cut = galSmall.matches && !galAll && list.length > GAL_FIRST + 2;
   grid.innerHTML = "";
-  list.forEach((p, i) => {
+  galMore.hidden = !cut;
+  galMore.textContent = `הצגת כל ${list.length} התמונות`;
+  galMore.onclick = () => { galAll = true; renderGallery(f); grid.children[GAL_FIRST]?.focus({ preventScroll: true }); };
+  (cut ? list.slice(0, GAL_FIRST) : list).forEach((p) => { const i = list.indexOf(p);
     const b = document.createElement("button");
     b.className = "m-item";
     const [w, h] = (SIZES[p.k] || "720x480").split("x");
